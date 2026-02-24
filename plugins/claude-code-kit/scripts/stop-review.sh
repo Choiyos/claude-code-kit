@@ -65,6 +65,6 @@ fi
 echo "$(date '+%H:%M:%S') [Stop] reviewing ${FILE_COUNT} new files (since ts:${LAST_REVIEWED}): $FILE_LIST" >> "$HOME/.claude/cache/kit-debug.log"
 
 # Output JSON to block stop and inject review prompt
-printf '{"decision":"block","reason":"Review %d code files modified since last review: %s\\n\\nCheck for:\\n1) async functions without try-catch or error handling\\n2) API/DB operations without error responses\\n3) SQL injection or security vulnerabilities\\n4) Missing null checks\\n5) Unhandled promises (forEach + async)\\n6) Sensitive data exposure in logs\\n\\nIf everything looks good, say nothing extra. If issues found, briefly list them with file paths."}\n' "$FILE_COUNT" "$FILE_LIST"
+printf '{"decision":"block","reason":"IMPORTANT: You MUST use the Read tool to read each file before reviewing. Do NOT skip reading.\\n\\nRead and review %d code files modified since last review: %s\\n\\nAfter reading each file, check for:\\n1) async functions without try-catch or error handling\\n2) API/DB operations without error responses\\n3) SQL injection or security vulnerabilities\\n4) Missing null checks\\n5) Unhandled promises (forEach + async)\\n6) Sensitive data exposure in logs\\n\\nIf everything looks good, say nothing extra. If issues found, briefly list them with file paths."}\n' "$FILE_COUNT" "$FILE_LIST"
 
 exit 0

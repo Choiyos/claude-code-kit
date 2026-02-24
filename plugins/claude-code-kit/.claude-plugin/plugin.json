@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "description": "Universal Claude Code infrastructure kit: 8 specialized agents, dev-docs workflow, quality checks, and cache management. Works with any project and tech stack.",
   "author": {
-    "name": "Our Team"
+    "name": "Choiyos"
   },
-  "repository": "https://github.com/our-team/claude-code-kit",
+  "repository": "https://github.com/Choiyos/claude-code-kit",
   "license": "MIT",
   "keywords": [
     "agents",

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "claude-code-kit",
+  "description": "Universal Claude Code infrastructure kit with specialized agents, dev-docs workflow, quality hooks, and cache management",
+  "owner": {
+    "name": "Choiyos"
+  },
+  "plugins": [
+    {
+      "name": "claude-code-kit",
+      "description": "Universal Claude Code infrastructure kit: 9 specialized agents, dev-docs workflow, quality checks, and cache management. Works with any project and tech stack.",
+      "source": "./plugins/claude-code-kit",
+      "category": "development",
+      "homepage": "https://github.com/Choiyos/claude-code-kit"
+    }
+  ]
+}
